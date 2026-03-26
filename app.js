@@ -1,0 +1,43 @@
+        // const heading= React.createElement("h1",{},"hello");
+        // const roots =ReactDOM.createRoot(document.getElementById("roots"));
+        // roots.render(heading);
+
+// const { Children } = require("react");
+
+
+
+        // const parent=
+        // React.createElement("div",{id:parent},
+        // React.createElement("div",{id:Child},
+        // React.createElement("h1",{},"Big one")
+        // )
+        // );
+        // console.log(parent)
+
+        // const roots =ReactDOM.createRoot(document.getElementById("roots"));
+        //  roots.render(parent);
+
+        const parent=React.createElement("div",{id:"parent"},
+                [
+                        React.createElement("div",{id:"child"},
+                                [
+                                        React.createElement("h1",{},"h1 tag"),
+                                        React.createElement("h2",{},"h2 tag"),
+
+                                ]
+                        ),
+                      React.createElement("div",{id:"child1"},
+                                [
+                                        React.createElement("h1",{},"h1 tag"),
+                                        React.createElement("h2",{},"h2 tag"),
+
+                                ]
+                        ),  
+                ]
+        );
+
+        console.log(parent);
+
+        const root =ReactDOM.createRoot(document.getElementById("root   "));
+
+        root.render(parent);
